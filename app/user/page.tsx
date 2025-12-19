@@ -1,3 +1,15 @@
+"use client"
+
+import { useEffect } from "react"
+import { useRouter } from "next/navigation"
+
 export default function UserPage() {
-  return <h1>User Page</h1>;
+  const router = useRouter()
+
+  useEffect(() => {
+    // Redirect users to the landing page
+    router.replace("/")
+  }, [router])
+
+  return null
 }

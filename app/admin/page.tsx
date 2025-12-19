@@ -1,3 +1,19 @@
-export default function AdminPage() {
-  return <h1>Admin Page</h1>;
+"use client";
+
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+
+export default function Home() {
+  const router = useRouter();
+
+  useEffect(() => {
+    const adminUser = localStorage.getItem("adminUser");
+    if (adminUser) {
+      router.push("/admin/dashboard");
+    } else {
+      router.push("/Form/login");
+    }
+  }, [router]);
+
+  return null;
 }

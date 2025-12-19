@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.css";
+import "@/styles/globals.css";
 // import PrimeSSRProvider from "../prime-ssr-provider";
 
 export const metadata: Metadata = {
@@ -14,9 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>
-         {children}
-     </body>
+      <body>{children}</body>
     </html>
   );
 }

@@ -1,22 +1,14 @@
-import type { Metadata } from "next";
-import "./globals.css";
-// import PrimeSSRProvider from "../prime-ssr-provider";
+import './globals.css';
 
-export const metadata: Metadata = {
-  title: "Country Explorer",
-  description: "PrimeReact + Next.js",
+export const metadata = {
+  title: 'My App',
+  description: 'Example',
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>
-         {children}
-     </body>
+      <body>{children}</body>
     </html>
   );
 }

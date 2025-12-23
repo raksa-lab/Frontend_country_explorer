@@ -4,10 +4,10 @@ export default function UserLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div>
-      <main className="pt-16">
+    <section>
+      <main className="px-4-5">
         {children}
       </main>
-    </div>
+    </section>
   );
 }

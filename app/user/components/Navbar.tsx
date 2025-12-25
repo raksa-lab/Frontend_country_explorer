@@ -31,7 +31,7 @@ export default function Navbar() {
         {/* LOGO */}
         <Link href="/user" className="flex items-center space-x-2">
           <Globe className="w-8 h-8 text-sky-600" />
-          <span className="font-semibold text-lg bg-gradient-to-r from-[#155DFC] to-[#009689] bg-clip-text text-transparent">
+          <span className="font-semibold text-lg bg-linear-to-r from-[#155DFC] to-[#009689] bg-clip-text text-transparent">
             CountryExplorer
           </span>
         </Link>
@@ -46,7 +46,7 @@ export default function Navbar() {
                 key={item.name}
                 href={item.path}
                 className={`relative group text-sm font-medium transition-colors py-2 ${
-                  isActive ? "text-blue-600!" : "text-gray-600 hover:text-blue-600"
+                  isActive ? "text-blue-600!" : "!text-gray-600 hover:text-blue-600"
                 }`}
               >
                 {item.name}
@@ -67,7 +67,7 @@ export default function Navbar() {
               searchFocused ? "ring-2 ring-sky-500 bg-white shadow-sm" : "hover:bg-gray-200"
             }`}
           >
-            <Search className="w-4 h-4 text-gray-400 mr-2" />
+            <Search className="w-4 h-4 !text-gray-600 mr-2" />
             <input
               placeholder="Search countries..."
               onFocus={() => setSearchFocused(true)}

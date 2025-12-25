@@ -1,13 +1,12 @@
+@import "primereact/resources/primereact.min.css";
+@import "primeicons/primeicons.css";
+@import "primereact/resources/themes/lara-light-indigo/theme.css";
+@import "primeflex/primeflex.css";
+
 @import "tailwindcss";
+@import "flag-icons/css/flag-icons.min.css";
 
-/* Wrap PrimeReact in a layer so it doesn't override Tailwind utilities */
-@layer primereact {
-  @import "primereact/resources/primereact.min.css";
-  @import "primeicons/primeicons.css";
-  @import "primereact/resources/themes/lara-light-indigo/theme.css";
-  @import "primeflex/primeflex.css";
-}
-
+/* Custom Tailwind base */
 @theme {
   --font-sans: Arial, Helvetica, sans-serif;
 }
